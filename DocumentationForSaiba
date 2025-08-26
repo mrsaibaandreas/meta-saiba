@@ -1,0 +1,14 @@
+No more source package available because -c clean?
+1. unpack
+2. bitbake -e <recipe> | grep ^S
+3. go to that directory
+
+How to create patch
+1. devtool modify <recipe>
+2. go to build/workspace/recipes/<recipe>
+3. modify file
+4. devtool build <recipe> to check if everything is ok
+5a. if not ok go back to step 3, else go to 5b
+5b. git add <file>, git commit -m "<message_will_be_patch_name>"
+6.  devtool update-recipe -a <path_to_layer> <recipe>
+7. bitbake <Recipe>, bitbake <image>

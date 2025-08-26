@@ -1,0 +1,18 @@
+From cf31285931d6b64d227aed968215045e9fa907db Mon Sep 17 00:00:00 2001
+From: mrsaiba <andreasqp@gmail.com>
+Date: Tue, 26 Aug 2025 15:18:34 +0300
+Subject: [PATCH] Update profile to have figlet
+
+---
+ profile | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/profile b/profile
+index 375be64..9560d55 100644
+--- a/profile
++++ b/profile
+@@ -72,3 +72,4 @@ fi
+ export PATH PS1 OPIEDIR QPEDIR QTDIR EDITOR TERM
+ 
+ umask 022
++figlet -w 280 Yocto for Raspberry3A+

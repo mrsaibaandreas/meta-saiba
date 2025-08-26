@@ -1,0 +1,11 @@
+meta-mrsaiba
+
+Setup:
+    1. Add meta-saiba to bblayers.conf
+    2. Add dependencies layers:
+        - meta-oe/mete-openembedded - for figlet
+        - meta-raspberrypi - for raspberry support
+        - add them to bblayers.conf
+    3. Change MACHINE type to raspberrypi3 in build/local.conf (build is generate by sourcing oe-init-build-env)
+    4. Add "LICENSE_FLAGS_ACCEPTED = "synaptics-killswitch"" to build/local.conf
+    5. bitbake core-image-minimal (for a simple image)
