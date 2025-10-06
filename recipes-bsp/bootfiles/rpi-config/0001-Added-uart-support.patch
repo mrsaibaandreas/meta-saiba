@@ -1,0 +1,18 @@
+From 0c10ff2ecce4ac1fee3343ab21da247906bce574 Mon Sep 17 00:00:00 2001
+From: mrsaiba <andreasqp@gmail.com>
+Date: Mon, 6 Oct 2025 20:19:30 +0300
+Subject: [PATCH] Added uart support
+
+---
+ config.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/config.txt b/config.txt
+index e28ed02..69fa5a9 100644
+--- a/config.txt
++++ b/config.txt
+@@ -1478,3 +1478,4 @@
+ ##     Information can be found in overlays/README
+ ##
+ #dtoverlay=act-led,activelow=off
++enable_uart=1

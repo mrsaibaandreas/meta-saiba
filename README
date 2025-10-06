@@ -7,5 +7,7 @@ Setup:
         - meta-raspberrypi - for raspberry support
         - add them to bblayers.conf
     3. Change MACHINE type to raspberrypi3 in build/local.conf (build is generate by sourcing oe-init-build-env)
-    4. Add "LICENSE_FLAGS_ACCEPTED = "synaptics-killswitch"" to build/local.conf
+    4. Add to build/local.conf
+        Add "LICENSE_FLAGS_ACCEPTED = "synaptics-killswitch""
+        Add "ENABLE_UART = "1"" 
     5. bitbake core-image-minimal (for a simple image)
